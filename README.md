@@ -1,11 +1,13 @@
+<p>
 <picture>
 <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
 <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
 <img src="assets/banner-light.svg" alt="한태경. AI 서비스를 기획하고 만듭니다" width="846">
 </picture>
+</p>
 
-AI 서비스를 기획하고 만듭니다. AI가 틀리거나 답의 근거가 부족하면 다시 묻거나 담당자에게 넘기도록 흐름을 짜고, 그대로 움직이는지 시험으로 확인합니다.
+AI가 틀리거나 답의 근거가 부족하면 다시 묻거나 담당자에게 넘기도록 흐름을 짜고, 그대로 움직이는지 시험으로 확인합니다.
 
 **관심 직무** AI 서비스 개발 · 서비스 기획 · 업무 자동화<br>
 **먼저 볼 것** [포크스팟 써 보기](https://htk0810.github.io/matjip-map/) (회원가입 없이 바로 열립니다)<br>
@@ -111,7 +113,7 @@ AI 서비스를 기획하고 만듭니다. AI가 틀리거나 답의 근거가 �
 
 [팀 저장소](https://github.com/ik-e/dubakwi-ttareungi-support) · [흐름 설계서](https://github.com/ik-e/dubakwi-ttareungi-support/blob/97848c112fa1aeb854a3f2e8fb9f8797d1432a8d/docs/project/WORKFLOW-DESIGN.md) · [작성한 코드 변경](https://github.com/ik-e/dubakwi-ttareungi-support/pull/16)
 
-<img src="assets/dubakwi-flow.png" alt="문의 접수부터 답변 검증, 티켓 종료까지 이어지는 두바퀴 처리 흐름 화면" width="640">
+<p><img src="assets/dubakwi-flow.png" alt="문의 접수부터 답변 검증, 티켓 종료까지 이어지는 두바퀴 처리 흐름을 재생해 보는 시뮬레이션 화면" width="640"></p>
 
 - 답할 수 있는 문의는 안내하고, 정보가 부족하면 되묻고, 급하거나 근거가 없으면 담당자에게 넘기도록 흐름을 나눴습니다.
 - 답변을 검토하는 AI가 통과시켜도 숫자와 처리 약속을 근거와 다시 대조하게 했습니다. 근거에 없는 환불 완료를 약속하는 답변은 담당자에게 넘어갑니다.
@@ -133,7 +135,7 @@ AI 서비스를 기획하고 만듭니다. AI가 틀리거나 답의 근거가 �
 
 [팀 저장소](https://github.com/encore-ai-campus/aio-01-p3-team4) · [장애 시험 기록](https://github.com/encore-ai-campus/aio-01-p3-team4/blob/652f226dc603a6814e3327c7c334a3394fcc0feb/docs/reports/deploy_and_recovery.md)
 
-<img src="assets/civil-complaint.png" alt="불편을 한 줄로 적고 처리 단계를 확인하는 생활 민원 길잡이 화면" width="640">
+<p><img src="assets/civil-complaint.png" alt="불편을 한 줄로 적고 처리 단계를 확인하는 생활 민원 길잡이 화면" width="640"></p>
 
 - AI의 답이 깨지면 다른 모델을 부르고, 그것도 실패하면 정해 둔 규칙으로 처리를 이어 가게 했습니다. 팀 배포 시험에서 깨진 응답을 한 번씩 넣은 10건이 모두 이어졌습니다. 응답 지연을 세 번 연속 넣은 5건은 재시도 한도에 걸려 실패했습니다.
 - "가로등은 정상입니다"를 AI가 고장 신고로 분류해도 그대로 믿지 않고, 어떤 불편인지 다시 묻게 했습니다.
